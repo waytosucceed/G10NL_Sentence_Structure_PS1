@@ -1,0 +1,142 @@
+{
+  "heading": "Sentence Structure",
+  "topics": [
+    {
+      "heading": "Sentence Structure",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Identify the type of sentence:<br>“Although the library was unusually crowded, the students completed their research quietly, and the librarian resumed shelving the returned books.”"
+    ],
+    "options": [
+      { "text": "Simple sentence" },
+      { "text": "Compound sentence" },
+      { "text": "Complex sentence" },
+      { "text": "Compound–complex sentence" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which option correctly forms a complex sentence from these clauses?<br>Clause 1: The scientists completed the experiment.<br>Clause 2: They recorded the results immediately."
+    ],
+    "options": [
+      { "text": "The scientists completed the experiment, and they recorded the results immediately." },
+      { "text": "The scientists completed the experiment when they recorded the results immediately." },
+      { "text": "When the scientists completed the experiment, they recorded the results immediately." },
+      { "text": "The scientists completed the experiment; they recorded the results immediately." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which option contains two independent clauses joined incorrectly?"
+    ],
+    "options": [
+      { "text": "The rain continued all night, yet the match was not cancelled." },
+      { "text": "The rain continued all night, the match was not cancelled." },
+      { "text": "The rain continued all night; the match was not cancelled." },
+      { "text": "The rain continued all night; however, the match was not cancelled." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Identify the dependent clause in the sentence:<br>“The protesters moved forward slowly because the police blocked the main entrance.”"
+    ],
+    "options": [
+      { "text": "The protesters moved forward slowly" },
+      { "text": "Because the police blocked the main entrance" },
+      { "text": "The police blocked the main entrance" },
+      { "text": "Protesters moved forward slowly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Why is the following sentence not a simple sentence?<br>“The lantern flickered briefly, but the hallway remained completely dark.”"
+    ],
+    "options": [
+      { "text": "It contains two independent clauses joined by a coordinating conjunction." },
+      { "text": "It contains a dependent clause and an independent clause." },
+      { "text": "It contains several descriptive phrases." },
+      { "text": "It begins with a subordinating conjunction." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Choose the correctly written compound–complex sentence:"
+    ],
+    "options": [
+      { "text": "The fog lifted suddenly, and the pilots could see the runway clearly." },
+      { "text": "As the fog lifted suddenly, the pilots could see the runway clearly." },
+      { "text": "The fog lifted suddenly, and the pilots could see the runway clearly as the control tower issued new instructions." },
+      { "text": "The fog lifted suddenly, the pilots could see the runway clearly, and the control tower issued new instructions." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which option uses a semicolon correctly to join independent clauses?"
+    ],
+    "options": [
+      { "text": "The crowd cheered loudly; because the final goal was scored." },
+      { "text": "The crowd cheered loudly; the players celebrated on the field." },
+      { "text": "The crowd cheered loudly; and the players celebrated on the field." },
+      { "text": "The crowd cheered loudly; when the final goal was scored." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Identify the type of sentence:<br>“The engineer reviewed the blueprints while the team prepared the equipment needed for the test.”"
+    ],
+    "options": [
+      { "text": "Simple" },
+      { "text": "Compound" },
+      { "text": "Complex" },
+      { "text": "Compound–complex" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which option contains a phrase, not a clause?"
+    ],
+    "options": [
+      { "text": "When the engines stalled" },
+      { "text": "After the meeting ended" },
+      { "text": "During the early morning hours" },
+      { "text": "Because the lights dimmed" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which option best combines the clauses into a compound sentence?<br>Clause 1: The researchers improved the design.<br>Clause 2: The results became more accurate."
+    ],
+    "options": [
+      { "text": "Although the researchers improved the design, the results became more accurate." },
+      { "text": "The researchers improved the design however the results became more accurate." },
+      { "text": "The researchers improved the design, so the results became more accurate." },
+      { "text": "The researchers improved the design although the results became more accurate." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
